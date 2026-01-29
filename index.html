@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NextДеньги: Быстрые займы для молодежи</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">Next<span>Деньги</span></div>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="about.html">О нас</a></li>
+                    <li><a href="#howItWorks">Как получить займ</a></li>
+                    <li><a href="#blog-section">Блог</a></li>
+                    <li><a href="#footer">Контакты</a></li>
+                </ul>
+                <a href="#callbackForm" class="btn-primary">Оформить Займ</a>
+            </nav>
+            <div class="burger-menu" id="burgerMenu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <div class="mobile-menu" id="mobileMenu">
+        <ul class="mobile-nav-list">
+            <li><a href="about.html">О нас</a></li>
+            <li><a href="#howItWorks">Как получить займ</a></li>
+            <li><a href="#blog-section">Блог</a></li>
+            <li><a href="#footer">Контакты</a></li>
+            <li><a href="#callbackForm" class="btn-primary">Оформить Займ</a></li>
+        </ul>
+    </div>
+
+    <main>
+        <section class="hero-section">
+            <div class="container">
+                <div class="hero-content">
+                    <h1>NextДеньги: Твой следующий шаг к свободе!</h1>
+                    <div class="counter-block">
+                        <div class="counter-display" id="approvedLoansCounter">1,547,890</div>
+                        <p class="counter-label">ОДОБРЕННЫХ ЗАЙМОВ</p>
+                    </div>
+
+                    <div class="loan-calculator">
+                        <div class="slider-group">
+                            <label for="amountSlider">Сумма займа</label>
+                            <div class="slider-wrapper">
+                                <span id="amountValue">30 000 ₽</span>
+                                <input type="range" id="amountSlider" min="5000" max="100000" value="30000" step="5000">
+                            </div>
+                        </div>
+                        <div class="slider-group">
+                            <label for="termSlider">Срок</label>
+                            <div class="slider-wrapper">
+                                <span id="termValue">7 дней</span>
+                                <input type="range" id="termSlider" min="7" max="60" value="7" step="7">
+                            </div>
+                        </div>
+
+                        <div class="calculation-results">
+                            <div>
+                                <p>На руки:</p>
+                                <span id="receivedAmount">30 000 ₽</span>
+                            </div>
+                            <div>
+                                <p>К возврату:</p>
+                                <span id="returnAmount">30 700 ₽</span>
+                            </div>
+                            <div>
+                                <p>Ежедневный платёж:</p>
+                                <span id="dailyPayment">4 386 ₽</span>
+                            </div>
+                        </div>
+
+                        <button class="btn-action">ПОЛУЧИТЬ ДЕНЬГИ</button>
+                    </div>
+
+                    <div class="benefits-grid">
+                        <div class="benefit-item">
+                            <i class="fas fa-piggy-bank"></i>
+                            <p>Сэкономлено: <br>12,345 ₽</p>
+                        </div>
+                        <div class="benefit-item">
+                            <i class="fas fa-clock"></i>
+                            <p>Быстрые решения: <br>48 сек.</p>
+                        </div>
+                        <div class="benefit-item">
+                            <i class="fas fa-smile"></i>
+                            <p>Довольных клиентов: <br>98%</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="social-links-desktop">
+                    <a href="#" class="social-icon"><i class="fab fa-vk"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-viber"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <section class="how-it-works-section" id="howItWorks">
+            <div class="container">
+                <h2>Как работает NextДеньги?</h2>
+                <div class="steps-grid">
+                    <div class="step-card">
+                        <h3>Шаг 1: подайте заявку</h3>
+                        <p>Мы сделали анкету настолько удобной, что на ее заполнение потребуется не более 7 минут.</p>
+                    </div>
+                    <div class="step-card">
+                        <h3>Шаг 2: дождитесь одобрения</h3>
+                        <p>На этом этапе мы проводим тщательную оценку заёмщика, поэтому нам нужно время - 2 минуты.</p>
+                    </div>
+                    <div class="step-card">
+                        <h3>Шаг 3: получите деньги на карту</h3>
+                        <p>Еще одна минутка - и вуаля! Деньги мгновенно поступят на вашу карту.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="blog-section" id="blog-section">
+            <div class="container">
+                <h2>Блог и полезные советы</h2>
+                <div class="blog-grid">
+                    <div class="blog-card">
+                        <img src="ChatGPT-Image-5-dek.-2025-g._-15_36_31.png" alt="Безопасный займ">
+                        <h3>Как выбрать безопасный займ</h3>
+                        <p>#финансы #займы</p>
+                    </div>
+                    <div class="blog-card">
+                        <img src="w37gsemov6233rgwschjwkd954x2dyph.jpg" alt="ФИнансовая свобода">
+                        <h3>5 шагов к финансовой свободе</h3>
+                        <p>#бюджет #советы</p>
+                    </div>
+                    <div class="blog-card">
+                        <img src="investors-are-calculating-calculator-investment-costs-holding-smartphone-hand_533890-1754.avif" alt="Article 3">
+                        <h3>5 идей к финансовым тратам</h3>
+                        <p>#инвестиции #молодежь</p>
+                    </div>
+                    <div class="blog-card video-card">
+                        <img src="Gemini_Generated_Image_hwbf42hwbf42hwbf.png" alt="Video Review">
+                        <i class="fas fa-play-circle play-icon"></i>
+                        <h3>Отзывы от наших клиентов</h3>
+                        <p>#отзывы #качество</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="callback-section" id="callbackForm">
+    <div class="container">
+        <h2>Нужна консультация?</h2>
+        <p class="section-description">Оставьте свои данные, и мы перезвоним, чтобы помочь с выбором оптимального займа.</p>
+        <form class="callback-form" id="loanApplicationForm"> 
+            <input type="text" id="loanName" placeholder="Твое имя" required>
+            <input type="tel" id="loanPhone" placeholder="Номер телефона" required>
+            <input type="number" id="loanAmount" placeholder="Желаемая сумма займа (₽)" min="5000" max="100000" required>
+            <button type="submit" class="btn-action">Перезвоните мне</button>
+        </form>
+    </div>
+</section>
+
+        <section class="newsletter-section">
+            <div class="container">
+                <h2>Подписка</h2>
+                <div class="newsletter-form">
+                    <input type="email" placeholder="Твой email">
+                    <button class="btn-primary">Подписаться</button>
+                </div>
+                <p>45,000+ подписчиков</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-col">
+                <div class="logo">Next<span>Деньги</span></div>
+                <p class="copyright">&copy; 2026 NextДеньги. Все права защищены.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Контакты</h3>
+                <p><i class="fas fa-map-marker-alt"></i> 123456, г. Москва, ул. Примерная, д. 10, оф. 20</p>
+                <p><i class="fas fa-phone-alt"></i> <a href="tel:+74951234567">+7 (495) 123-45-67</a></p>
+                <p><i class="fas fa-clock"></i> Время работы: Круглосуточно</p>
+            </div>
+            <div class="footer-col">
+                <h3>Мы в соцсетях</h3>
+                <div class="footer-social-links">
+                    <a href="#" class="social-icon-footer"><i class="fab fa-vk"></i></a>
+                    <a href="#" class="social-icon-footer"><i class="fab fa-viber"></i></a>
+                    <a href="#" class="social-icon-footer"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-icon-footer"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <div class="online-consultant" id="onlineChatBtn">
+        <i class="fas fa-comments"></i>
+        <p>Пройдите <br>квиз!</p>
+    </div>
+    <div class="online-consultant" style="left: 14rem;">
+        <i class="fas fa-comments"></i>
+        <p>Онлайн чат<br>24/7</p>
+    </div>
+
+    <div class="quiz-popup-wrapper" id="quizPopup">
+        <div class="quiz-popup-content">
+            <button class="quiz-close-btn" id="closeQuizBtn"><i class="fas fa-times"></i></button>
+            <h3>Квиз: Ваши знания о микрозаймах</h3>
+            <div class="quiz-step-indicator" id="quizStepIndicator">
+                <span class="active"></span><span></span><span></span><span></span>
+            </div>
+            <form id="quizForm">
+                <div class="quiz-question-container active" data-step="1">
+                    <p class="quiz-question">1. Насколько хорошо вы разбираетесь в законодательстве относительно микрозаймов?</p>
+                    <div class="quiz-options">
+                        <label><input type="radio" name="q1" value="very-well" required> Отлично разбираюсь</label>
+                        <label><input type="radio" name="q1" value="average"> Имею общее представление</label>
+                        <label><input type="radio" name="q1" value="poorly"> Разбираюсь плохо</label>
+                        <label><input type="radio" name="q1" value="not-at-all"> Совсем не разбираюсь</label>
+                    </div>
+                </div>
+
+                <div class="quiz-question-container" data-step="2">
+                    <p class="quiz-question">2. Насколько вы доверяете местным МФО?</p>
+                    <div class="quiz-options">
+                        <label><input type="radio" name="q2" value="fully-trust" required> Полностью доверяю</label>
+                        <label><input type="radio" name="q2" value="partially-trust"> Скорее доверяю, чем нет</label>
+                        <label><input type="radio" name="q2" value="little-trust"> Доверяю мало</label>
+                        <label><input type="radio" name="q2" value="no-trust"> Совсем не доверяю</label>
+                    </div>
+                </div>
+
+                <div class="quiz-question-container" data-step="3">
+                    <p class="quiz-question">3. Как часто вы пользуетесь услугами микрофинансовых организаций?</p>
+                    <div class="quiz-options">
+                        <label><input type="radio" name="q3" value="frequently" required> Часто (несколько раз в год)</label>
+                        <label><input type="radio" name="q3" value="rarely"> Редко (раз в год или реже)</label>
+                        <label><input type="radio" name="q3" value="never"> Никогда не пользовался(лась)</label>
+                    </div>
+                </div>
+
+                <div class="quiz-question-container" data-step="4">
+                    <p class="quiz-question">4. Что для вас является самым важным при выборе микрозайма?</p>
+                    <div class="quiz-options">
+                        <label><input type="radio" name="q4" value="low-interest" required> Низкая процентная ставка</label>
+                        <label><input type="radio" name="q4" value="fast-approval"> Быстрое одобрение</label>
+                        <label><input type="radio" name="q4" value="flexible-terms"> Гибкие условия возврата</label>
+                        <label><input type="radio" name="q4" value="transparency"> Прозрачность условий</label>
+                    </div>
+                </div>
+
+                <div class="quiz-buttons">
+                    <button type="button" id="prevQuizBtn" class="btn-primary" style="display: none;">Назад</button>
+                    <button type="button" id="nextQuizBtn" class="btn-primary">Далее</button>
+                    <button type="submit" id="submitQuizBtn" class="btn-action" style="display: none;">Завершить</button>
+                </div>
+            </form>
+            <div class="quiz-thank-you" id="quizThankYou" style="display: none;">
+                <p>Спасибо за участие в квизе!</p>
+                <i class="fas fa-check-circle"></i>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
